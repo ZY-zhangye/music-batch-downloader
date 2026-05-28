@@ -1,0 +1,5 @@
+ttkbootstrap>=1.10.0
+yt-dlp>=2024.0.0
+openpyxl>=3.1.0
+requests>=2.31.0
+langdetect>=1.0.9

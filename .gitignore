@@ -1,0 +1,36 @@
+# 配置文件（含 API Key）
+config.json
+
+# 下载目录
+downloads/
+
+# ffmpeg 二进制（太大，需自行放置）
+ffmpeg/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# 系统
+.DS_Store
+Thumbs.db
+*.xlsx
+
+# IDE
+.vscode/
+.idea/
+
+# 进度文件
+.progress_*.json
+download_progress.json
+
+# Claude
+.claude/
+
+# 临时文件
+test_*.py
+debug_*.py
